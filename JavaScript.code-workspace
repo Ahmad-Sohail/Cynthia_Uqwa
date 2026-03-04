@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../Web Development/JavaScript"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"iostream": "cpp"
+		}
+	}
+}
